@@ -1,12 +1,16 @@
 # Getting started with Corvophase
 
-These controls describe **3.0.0 RC3** for desktop Chrome, Opera GX and Firefox. If you have a test build, follow the installation instructions that came with it. The [project page](README.md) will list official downloads when available.
+This guide covers **Corvophase 3.0.0** on desktop. The panel shows **3.0.0**. Chrome and diagnostic reports may show the full build number, **3.0.0.1**. Check the [project page](README.md) for availability.
 
 ## Before playback
 
-Pause any open players. For Chrome and Opera GX, open Corvophase in the extensions menu and review the local data use. **Agree and enable** starts controls on future page loads. **Keep off** leaves new pages without Corvophase volume limits. Return to the same screen to change your choice. Pause and reload all open YouTube and Twitch tabs after either change. Firefox starts automatically on supported pages when you load the temporary add-on.
+If you’re switching from a test copy, [back up both sites](#back-up-and-restore-settings) before disabling the old copy. Run only one copy at a time.
 
-On either build, controls apply only to supported players. A browser that denies site access can prevent Corvophase from starting.
+**Chrome and Opera GX** — Pause playback and open Corvophase in the extensions menu. Review how it uses local data. Choose **Agree and enable** to activate controls on future page loads. **Keep off** leaves new pages without Corvophase volume limits. You can change this choice from the same menu. Pause and reload all open YouTube and Twitch tabs after a change.
+
+**Firefox** — If you have the temporary add-on, controls start automatically on supported pages when you load it.
+
+Corvophase needs permission to run on the site you’re using. If the panel doesn’t appear, check site access in your browser’s extension settings.
 
 ## First listen
 
@@ -29,7 +33,7 @@ Change the steps and Quick Quiet key in **Volume**. On Shorts, scroll beside the
 
 The **startup ceiling** limits the starting level, including channel pins. **YouTube max** also caps changes during playback. Both default to 1%. Twitch has its own settings. Raising a limit allows a higher level, so make changes gradually and set the exact level separately.
 
-If the speaker icon shows mute, check the player’s mute state as well. A temporary ad mute clears after the extension detects the end of the break. Ad detection depends on the site.
+If the player is muted, check its speaker button. **Mute detected ads** is on by default. Corvophase restores your listening level when it detects the end of a break. Detection can miss breaks. You can turn this setting off in **Volume**.
 
 ## Save a channel setup
 
@@ -37,12 +41,19 @@ Open **Profiles**, check the selected creator, and choose which settings to save
 
 **On** describes this player. **Auto On** controls future playback. A channel can inherit the site setting or override it. Sound, Auto Level and EQ each have their own switch. Turning processing off can make playback louder.
 
-YouTube and Shorts share settings. Twitch keeps its own. Before changing builds, use **Profiles → Export JSON** on each site. Keep both files private. When the same installation is updated, RC3 encrypts existing RC2 settings the first time it loads on each site. A separate install may start fresh. Losing the local key prevents recovery from the encrypted records alone. To restore, use **Import JSON** on the matching site and review the preview. Import respects stricter local limits.
+## Back up and restore settings
+
+YouTube and Shorts share settings. Twitch keeps its own.
+
+1. Open **Profiles → Export JSON** once on YouTube and once on Twitch. Keep both files private. They’re unencrypted and can include channel names and IDs.
+2. To restore a backup, open **Profiles → Import JSON** on the matching site. Review the preview and confirm. Stricter local volume limits still apply.
+
+Corvophase encrypts saved preferences in your browser. An update to the same installation converts older RC2 settings on the first successful read for each site. A separate installation may start fresh. If the browser loses the encryption key, you’ll need a backup to recover those settings.
 
 ## Something went wrong?
 
 Pause playback if the sound jumps. Note the browser, version, site, last action, displayed percentage and what you heard. Check for a second volume extension or an older copy running at the same time. Reloading the tab clears the event history.
 
-[Open a support issue](https://github.com/OssariumLabs/Corvophase/issues/new/choose) with a short description. A settings backup can identify channels. A Monitor export is a separate diagnostic file. Keep both private. If you received a private test build, you can contact the person who shared it directly.
+[Open a support issue](https://github.com/OssariumLabs/Corvophase/issues/new/choose) with a short description. A settings backup can identify channels. A Monitor export is a separate diagnostic file. Keep both private.
 
 [Project overview](README.md) · [Privacy](PRIVACY.md) · [License](LICENSE.txt)

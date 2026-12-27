@@ -13,7 +13,7 @@
 
 Corvophase gives you finer control over sound on **YouTube, YouTube Shorts, and Twitch**. Roll the mouse wheel down once to move from **1.00% to 0.90%**. Hold <kbd>Alt</kbd> for the next tick and you’re at **0.89%**. You can also type the exact level you want.
 
-> **3.0.0 RC3 is in private testing.** There’s no public installer yet. This page is for documentation and support. The source is private.
+> **Corvophase 3.0.0** · We’ll add the official Chrome Web Store link here when Corvophase is published. This repository hosts documentation and support. The source code is private.
 
 ## While you listen
 
@@ -29,7 +29,7 @@ On Chrome and Opera GX, open Corvophase from the extensions menu and choose **Ag
 
 ## Privacy and support
 
-Audio processing stays in your browser. RC3 encrypts saved preferences locally. Files you export are readable JSON. Corvophase has no account requirement or telemetry. [Read the privacy policy](PRIVACY.md) for details about site access, local storage and files you export.
+Corvophase processes audio and encrypts saved preferences in your browser. Files you export are readable JSON. Corvophase has no account requirement or telemetry. [Read the privacy policy](PRIVACY.md) for details about site access, local storage and files you export.
 
 [Report a problem or ask a question](https://github.com/OssariumLabs/Corvophase/issues/new/choose). Issues are public. Please leave out account details, raw logs and settings backups.
 
