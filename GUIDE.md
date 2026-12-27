@@ -1,6 +1,12 @@
 # Getting started with Corvophase
 
-These controls describe **3.0.0 RC2** for desktop Chrome, Opera GX and Firefox. If you have a test build, follow the installation instructions that came with it. The [project page](README.md) will list official downloads when available.
+These controls describe **3.0.0 RC3** for desktop Chrome, Opera GX and Firefox. If you have a test build, follow the installation instructions that came with it. The [project page](README.md) will list official downloads when available.
+
+## Before playback
+
+Pause any open players. For Chrome and Opera GX, open Corvophase in the extensions menu and review the local data use. **Agree and enable** starts controls on future page loads. **Keep off** leaves new pages without Corvophase volume limits. Return to the same screen to change your choice. Pause and reload all open YouTube and Twitch tabs after either change. Firefox starts automatically on supported pages when you load the temporary add-on.
+
+On either build, controls apply only to supported players. A browser that denies site access can prevent Corvophase from starting.
 
 ## First listen
 
@@ -31,7 +37,7 @@ Open **Profiles**, check the selected creator, and choose which settings to save
 
 **On** describes this player. **Auto On** controls future playback. A channel can inherit the site setting or override it. Sound, Auto Level and EQ each have their own switch. Turning processing off can make playback louder.
 
-YouTube and Shorts share settings. Twitch keeps its own. Before changing builds, use **Profiles → Export JSON** on each site. To restore, use **Import JSON** on the matching site and review the preview. Import respects stricter local limits.
+YouTube and Shorts share settings. Twitch keeps its own. Before changing builds, use **Profiles → Export JSON** on each site. Keep both files private. When the same installation is updated, RC3 encrypts existing RC2 settings the first time it loads on each site. A separate install may start fresh. Losing the local key prevents recovery from the encrypted records alone. To restore, use **Import JSON** on the matching site and review the preview. Import respects stricter local limits.
 
 ## Something went wrong?
 

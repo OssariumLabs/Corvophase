@@ -13,7 +13,7 @@
 
 Corvophase gives you finer control over sound on **YouTube, YouTube Shorts, and Twitch**. Roll the mouse wheel down once to move from **1.00% to 0.90%**. Hold <kbd>Alt</kbd> for the next tick and you’re at **0.89%**. You can also type the exact level you want.
 
-> **3.0.0 RC2 is in private testing.** There’s no public installer yet. This page is for documentation and support. The source is private.
+> **3.0.0 RC3 is in private testing.** There’s no public installer yet. This page is for documentation and support. The source is private.
 
 ## While you listen
 
@@ -25,11 +25,11 @@ Corvophase gives you finer control over sound on **YouTube, YouTube Shorts, and 
 | Turn down sustained loud passages | Enable **Auto Level**. It leaves the player percentage alone. |
 | Shape the sound | Adjust the **10-band EQ** by dragging a point or typing precise values. |
 
-A fresh install starts with a 1% ceiling. YouTube also has a separate maximum. These affect the player only. Your speakers, headphones and system mixer set the final listening level.
+On Chrome and Opera GX, open Corvophase from the extensions menu and choose **Agree and enable** to start. Pause and reload open player tabs. A fresh, enabled installation starts with a 1% ceiling. YouTube also has a separate maximum. These affect the player only. Your speakers, headphones and system mixer set the final listening level.
 
 ## Privacy and support
 
-Audio processing and saved preferences stay in your browser. Corvophase has no account requirement or telemetry. [Read the privacy policy](PRIVACY.md) for details about site access, local storage and files you export.
+Audio processing stays in your browser. RC3 encrypts saved preferences locally. Files you export are readable JSON. Corvophase has no account requirement or telemetry. [Read the privacy policy](PRIVACY.md) for details about site access, local storage and files you export.
 
 [Report a problem or ask a question](https://github.com/OssariumLabs/Corvophase/issues/new/choose). Issues are public. Please leave out account details, raw logs and settings backups.
 

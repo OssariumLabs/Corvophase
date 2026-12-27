@@ -11,7 +11,7 @@ body:
     id: version
     attributes:
       label: Browser and Corvophase version
-      placeholder: "For example, Firefox 140 and 3.0.0 RC2"
+      placeholder: "For example, Firefox 140 and 3.0.0 RC3"
   - type: dropdown
     id: location
     attributes:
