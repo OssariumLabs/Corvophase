@@ -1,0 +1,24 @@
+name: Permission request
+description: Ask about sharing a build, bundling, artwork, or another use outside the license.
+title: "[Permission] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Requests are public. Leave out confidential information and personal contact details.
+        Please review the [license](https://github.com/OssariumLabs/Corvophase/blob/main/LICENSE.txt) first.
+        Posting a request does not grant permission.
+  - type: input
+    id: material
+    attributes:
+      label: Which part of Corvophase and which version?
+      placeholder: "For example, a translated build or a logo"
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: How would you use or distribute it?
+      description: Describe the audience, any modifications, where it would appear and whether payment is involved.
+    validations:
+      required: true

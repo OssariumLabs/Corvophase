@@ -1,0 +1,31 @@
+name: Help or bug report
+description: Ask a question or describe a problem with playback, controls, or profiles.
+title: "[Support] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is public. Leave out names, account details, settings exports, raw logs and identifying images.
+        If the sound jumps, pause playback. You do not need to reproduce a loud event.
+  - type: input
+    id: version
+    attributes:
+      label: Browser and Corvophase version
+      placeholder: "For example, Firefox 140 and 3.0.0 RC2"
+  - type: dropdown
+    id: location
+    attributes:
+      label: Where did this happen?
+      options:
+        - YouTube video
+        - YouTube Shorts
+        - Twitch
+        - Several sites
+        - General question
+  - type: textarea
+    id: description
+    attributes:
+      label: What would you like help with?
+      description: For playback issues, describe your last action, the level shown, what you heard and what you expected.
+    validations:
+      required: true
