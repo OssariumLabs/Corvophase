@@ -1,0 +1,120 @@
+OSSARIUM LABS
+Corvophase Software License and End-User Agreement
+Version 1.0  |  December 27, 2026
+Licensor: gNecrOz, publishing as Ossarium Labs
+Permission requests: https://github.com/OssariumLabs/Corvophase/issues
+
+These terms apply to materials issued with this license. Posting this
+text does not change the terms of copies previously supplied without it.
+
+IN BRIEF
+
+Use Corvophase for free, including at work. Tinker with your own copy.
+Share what you learn and point others to the official download.
+Supporting development is entirely optional.
+
+1. Who and what this covers
+
+"We" means gNecrOz, the developer publishing as Ossarium Labs.
+"You" means the individual or organization using the extension.
+"Corvophase" means the browser extension and the code, artwork and
+documentation supplied with the version that includes these terms.
+The permissions and limits also cover the project documentation we
+publish with this license, whether or not you install the extension.
+
+You may read the license and follow its terms without opening a
+GitHub account. You need no separate permission for the uses below.
+
+We grant only rights we have authority to license. The respective
+rights holders keep ownership and reserve all rights not granted here.
+This license does not grant rights to videos, music or other content
+you play.
+
+2. Use it for free
+
+We grant you a worldwide, nonexclusive, royalty-free license to install,
+reinstall, run, display, perform and back up Corvophase on any number of
+devices you own or are authorized to manage. You may use it for personal,
+educational, nonprofit or commercial work, including monetized streams.
+
+An organization may deploy unmodified official copies to its own staff
+on managed devices. Keep the license and notices with those copies.
+Each staff member may use the extension under these same terms.
+
+3. Make it yours
+
+You may inspect, study, test, debug, modify and build your own copy
+for your own use. You may use your changes in paid work.
+For example, you may change the volume controls for your own livestream.
+
+You may conduct good-faith security research on installations you are
+authorized to test and report or publish your findings. This permission
+does not grant access to anyone else's data, accounts or systems.
+
+4. Share what you learn
+
+You may share your own settings, EQ presets, instructions and original
+scripts or patches that require a separate copy of Corvophase and do
+not include protected portions of it. Check exported profiles for
+channel names and other details you may wish to keep private.
+
+You may link to official downloads and show the name, interface and
+logo in reviews, screenshots, tutorials and demonstrations, including
+monetized ones. Clearly identify any unofficial changes you show.
+
+5. Distribution and branding
+
+Except as allowed above, by applicable law or by separate permission,
+you may not sell, sublicense, rehost, bundle or distribute Corvophase,
+modified builds or protected portions of its code, art or documentation.
+Ask for written permission before including those materials in another
+product or distributing a build to others.
+
+For permission, open an issue at the address above. Describe what you
+want to use and how you plan to share it. Issues are public. Leave out
+personal or confidential details. A request, a tip or a lack of response
+does not grant permission.
+
+Retain the rights notices supplied with your copies. Do not present
+unofficial software as an Ossarium Labs release or use our branding to
+imply sponsorship or endorsement. You remain free to develop independent
+tools with similar features. We claim no ownership of your original work.
+
+6. Voluntary support
+
+Everyone gets the same features in the same release. You never need to
+pay, register as a supporter or prove a payment to keep using that copy.
+A tip is a voluntary thank-you. It buys no additional license rights,
+priority support, influence over development or promise of future work.
+Any payment service you choose has its own terms and privacy practices.
+
+7. Duration and other rights
+
+You may keep using the version you received indefinitely under these
+terms. Any different terms offered with a later release apply only to
+that release. Your permissions are subject to the limits above.
+
+Where we publish material on GitHub, you keep any rights GitHub's
+terms grant for that material, including the right to fork a public
+repository on GitHub. This exception applies to the material actually
+published there. It does not authorize a separate extension listing.
+
+Separate licenses govern any identified third-party materials. These
+terms preserve applicable legal exceptions and rights that cannot be
+waived. They do not restrict separate rights of authorized stores and
+reviewers to inspect, sign, host and distribute Corvophase. You retain
+any reinstallation rights the store grants you. Mandatory store terms
+prevail if there is a conflict.
+
+8. What to expect
+
+Corvophase adjusts player audio. It cannot guarantee a particular
+listening level or control every sound your device produces. Websites
+and browsers can change how the extension works.
+
+To the extent permitted by law, we provide Corvophase as is, without
+warranties of merchantability, fitness for a particular purpose or
+uninterrupted operation. To the extent permitted by law, we are not
+liable for indirect or consequential losses arising from its use.
+Nothing here excludes liability or consumer remedies that applicable
+law protects.
