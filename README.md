@@ -27,6 +27,13 @@ Corvophase gives you finer control over sound on **YouTube, YouTube Shorts, and 
 
 On Chrome and Opera GX, open Corvophase from the extensions menu and choose **Agree and enable** to start. Pause and reload open player tabs. A fresh, enabled installation starts with a 1% ceiling. YouTube also has a separate maximum. These affect the player only. Your speakers, headphones and system mixer set the final listening level.
 
+## Community
+
+- **[Share an EQ preset](https://github.com/OssariumLabs/Corvophase/issues/new?template=eq-preset.yml)** or [browse community curves](https://github.com/OssariumLabs/Corvophase/issues?q=is%3Aissue+in%3Atitle+%22EQ+preset%22). The [EQ guide](eq/README.md) shows which ten settings to share and how to try them.
+- **[Help translate Corvophase](translations/README.md)**. Suggest a language, correct a phrase or contribute a complete translation. [Open the language form](https://github.com/OssariumLabs/Corvophase/issues/new?template=language.yml).
+
+These pages are public. Share the settings or wording you want people to see. Keep backups, logs, account details and extension packages private.
+
 ## Privacy and support
 
 Corvophase processes audio and encrypts saved preferences in your browser. Files you export are readable JSON. Corvophase has no account requirement or telemetry. [Read the privacy policy](PRIVACY.md) for details about site access, local storage and files you export.

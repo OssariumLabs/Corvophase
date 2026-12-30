@@ -1,0 +1,49 @@
+name: Share an EQ preset
+description: Share a ten-band curve for music, speech, streams or another use.
+title: "[EQ preset] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Add a name to the title and keep the [EQ preset] prefix so people can find it.
+        [Read the EQ guide](https://github.com/OssariumLabs/Corvophase/blob/main/eq/README.md).
+        This form is public. Paste band values only. Backups may expose channel IDs and profile names.
+  - type: textarea
+    id: purpose
+    attributes:
+      label: What does it sound like?
+      description: Describe the listening problem, what changed and where this works well.
+    validations:
+      required: true
+  - type: textarea
+    id: bands
+    attributes:
+      label: Ten-band settings
+      description: Replace the flat example. Choose Bell, Low shelf or High shelf. Use a dash for shelf Q and No for bypassed bands.
+      render: text
+      value: |
+        Band | Type | Hz | Gain (dB) | Q | Enabled
+        1 | Bell | 32 | 0 | 1 | Yes
+        2 | Bell | 64 | 0 | 1 | Yes
+        3 | Bell | 125 | 0 | 1 | Yes
+        4 | Bell | 250 | 0 | 1 | Yes
+        5 | Bell | 500 | 0 | 1 | Yes
+        6 | Bell | 1000 | 0 | 1 | Yes
+        7 | Bell | 2000 | 0 | 1 | Yes
+        8 | Bell | 4000 | 0 | 1 | Yes
+        9 | Bell | 8000 | 0 | 1 | Yes
+        10 | Bell | 16000 | 0 | 1 | Yes
+    validations:
+      required: true
+  - type: input
+    id: effects
+    attributes:
+      label: Optional Sound and Auto Level settings
+      placeholder: Sound off, Auto Level Balanced
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public contribution
+      options:
+        - label: I replaced the example with my settings and left out private details, profile backups and logs.
+          required: true

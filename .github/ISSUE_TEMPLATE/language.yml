@@ -1,0 +1,43 @@
+name: Language request or translation
+description: Request a language, improve a phrase or coordinate a translation.
+title: "[Language] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [English template and full translation guide](https://github.com/OssariumLabs/Corvophase/blob/main/translations/README.md)
+        This issue is public. Leave out personal details, logs, backups and extension packages.
+  - type: input
+    id: language
+    attributes:
+      label: Language and region
+      placeholder: Português (Brasil) or pt-BR
+    validations:
+      required: true
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: How would you like to help?
+      options:
+        - Request a language
+        - Correct wording
+        - Start a translation
+        - Review a translation
+        - Report a layout issue
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: Wording or request
+      description: For corrections, include the tab, current phrase and suggested wording. For a full translation, link your pull request when ready.
+      placeholder: Tell us what you would change and why.
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public contribution
+      options:
+        - label: I have left out private information. Ossarium Labs may edit and include any wording I contribute in Corvophase.
+          required: true
