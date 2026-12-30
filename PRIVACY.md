@@ -1,6 +1,6 @@
 # Corvophase privacy policy
 
-Version 3.0.0 · December 27, 2026
+Version 3.1.1 · December 29, 2026
 
 Corvophase processes audio and saves your settings in your browser. The extension sends no personal or playback data to its developer, advertisers, analytics providers or other third parties. It has no account, telemetry, tracking service or automatic error reporting.
 
@@ -20,13 +20,15 @@ A small script works alongside the website’s player to check volume increases 
 
 The storage permission lets the extension save settings locally in this browser profile. YouTube and Shorts share one set. Twitch has a separate set. These can include volume limits, the remembered level, mute and display preferences, panel position, keyboard and wheel choices, audio settings, saved EQ, and pins and profiles with channel identifiers and names. Restoring a backup can leave one local undo copy of the prior settings.
 
+The interface follows your browser language unless you choose a language in Display. A manual language choice is encrypted in this extension’s local storage and shared between the supported sites in the same browser profile. It stays separate from site backups. Choosing Browser default removes the saved language choice. Private tabs neither read nor write the normal language choice. All translations come with the extension.
+
 Corvophase encrypts saved settings, profile and undo data, and panel positions with AES-GCM. The browser stores the installation key in the extension's own IndexedDB. The site storage keys and record revisions remain visible. Encryption does not protect against someone who can use your browser profile. In an existing installation, RC2 records are converted separately on the first successful read for each site. Until then, older records can still be unencrypted. If the key is lost, recovery requires a separate backup.
 
 A background component checks the sending tab’s site and orders changes to shared site preferences across tabs. Panel placement is saved separately. The extension uses local extension storage, with no cloud sync by Corvophase. It does not keep a list of watched videos. If you allow the extension in a private window, it keeps the private tab’s settings in memory only. Files you download can still remain on disk.
 
 ## Diagnostics and files you control
 
-Monitor holds up to 120 events in the current tab. These can include elapsed times, numbered players, playback and ad transitions, adjustments and processing levels. Display can show a local test report. You can pause or clear the log. Reloading the page or closing the tab ends that log.
+Monitor holds up to 120 events in the current tab. These can include elapsed times, numbered players, playback and ad transitions, adjustments and processing levels. Monitor can also show a local diagnostic snapshot with player levels, control counts, storage status, audio settings and error codes. It clears when you close Diagnostics or leave Monitor. The snapshot stays local unless you copy and share it. You can pause or clear the log. Reloading the page or closing the tab ends that log.
 
 Downloaded files are unencrypted. Export log creates a readable JSON file with the site, build, events and current player state. It excludes page addresses, media identifiers, profile and channel names, and audio. Export JSON in Profiles creates a separate backup that includes saved channel identifiers, profile names and settings. Download names include the site and export time. Review files before sharing. An import reads a file you choose and asks for confirmation before applying it. Corvophase never sends the file anywhere.
 

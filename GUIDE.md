@@ -1,6 +1,6 @@
 # Getting started with Corvophase
 
-This guide covers **Corvophase 3.0.0** on desktop. The panel shows **3.0.0**. Chrome and diagnostic reports may show the full build number, **3.0.0.1**. Check the [project page](README.md) for availability.
+This guide covers **Corvophase 3.1.1** on desktop. See the [patch notes](CHANGELOG.md) and [project page](README.md) for changes and browser availability.
 
 ## Before playback
 
@@ -11,6 +11,12 @@ If you’re switching from a test copy, [back up both sites](#back-up-and-restor
 **Firefox** — If you have the temporary add-on, controls start automatically on supported pages when you load it.
 
 Corvophase needs permission to run on the site you’re using. If the panel doesn’t appear, check site access in your browser’s extension settings.
+
+## Change the language
+
+Press **Alt+N → Display → Language**. Choose a language to switch immediately across YouTube, Shorts and Twitch. To reset it, open the **fourth tab** and select the **first option** in the top menu. This removes the saved override and restores **Browser default**.
+
+The choice stays in this browser profile. Private tabs keep their choice in memory only. Audio settings remain separate by site. [Suggest a translation](translations/README.md) if you spot a phrase we could improve.
 
 ## First listen
 
@@ -50,7 +56,13 @@ YouTube and Shorts share settings. Twitch keeps its own.
 
 Corvophase encrypts saved preferences in your browser. An update to the same installation converts older RC2 settings on the first successful read for each site. A separate installation may start fresh. If the browser loses the encryption key, you’ll need a backup to recover those settings.
 
+## Share an EQ curve
+
+Use the [community EQ form](eq/README.md) to share ten band settings or try a curve by entering its values manually. Keep your full profile backup private.
+
 ## Something went wrong?
+
+**Monitor → Diagnostics** shows a local snapshot of the current player, including audio errors. **Refresh** updates it. **Close** clears the text and leaves the event history intact. Switching tabs in the panel also clears the snapshot. Expand **Storage and privacy** under Monitor for a summary of local data.
 
 Pause playback if the sound jumps. Note the browser, version, site, last action, displayed percentage and what you heard. Check for a second volume extension or an older copy running at the same time. Reloading the tab clears the event history.
 
