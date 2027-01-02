@@ -13,7 +13,7 @@
 
 Corvophase gives you finer control over sound on **YouTube, YouTube Shorts, and Twitch**. Roll the mouse wheel down once to move from **1.00% to 0.90%**. Hold <kbd>Alt</kbd> for the next tick and you’re at **0.89%**. You can also type the exact level you want.
 
-> **[Get Corvophase on the Chrome Web Store](https://chromewebstore.google.com/detail/corvophase-precision-volu/konmgnjagjhokhkcmgodgnoffbpjaapi)** · [3.1.1 patch notes](CHANGELOG.md)
+> **[Get Corvophase on the Chrome Web Store](https://chromewebstore.google.com/detail/corvophase-precision-volu/konmgnjagjhokhkcmgodgnoffbpjaapi)** · **[Get Corvophase on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/corvophase-precision-volume/)** · [3.1.1 patch notes](CHANGELOG.md)
 >
 > Choose from nine languages in **Display → Language**. This repository hosts documentation and support. The source code is private.
 
